@@ -35,6 +35,9 @@ THE SOFTWARE.
 */
 
 #include "MPU6050.h"
+#include <cstdint>
+#include <stdlib.h>
+#include <MPU6050_9Axis_MotionApps41.h>
 
 /** Default constructor, uses default I2C address.
  * @see MPU6050_DEFAULT_ADDRESS
